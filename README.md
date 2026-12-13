@@ -123,3 +123,4 @@ Use the display or chart settings to switch between Hz, kHz, and MHz, and the ax
 Nanovna Saver is an open-source project maintained by the NanoVNA community and is not affiliated with the NanoVNA hardware vendors. NanoVNA is a product name of its respective manufacturers, and Windows is a trademark of Microsoft Corporation.
 
 <!-- m:24550a2a54 -->
+
